@@ -100,5 +100,12 @@
     "icone": "icone_stv",
     "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/STV-BARRIL.apk",
     "packageName": "com.bx.live.mobile"
+  {,
+  {
+    "nome": "Wal Player",
+    "icone": "icone_wal",
+    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/walplayer.apk"
+    "packageName": "com.walplayer.tv"
   }
 ]
+
