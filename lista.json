@@ -102,10 +102,10 @@
     "packageName": "com.bx.live.mobile"
   {,
   {
-    "nome": "Wal Player",
+    "nome": "Wal tv",
     "icone": "icone_wal",
-    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/walplayer.apk"
-    "packageName": "com.walplayer.tv"
+    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/waltvtop.apk"
+    "packageName": "com.waltv.tv"
   }
 ]
 
