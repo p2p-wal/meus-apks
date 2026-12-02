@@ -11,24 +11,9 @@
     "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/veloplay.apk",
     "packageName": "com.global.veloplaytv"
   },
-  {
-    "nome": "My Family Cinema",
-    "icone": "icone_myfamily",
-    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/myfamily.apk",
-    "packageName": "com.myfamily.cinema"
-  },
-  {
-    "nome": "Ativador UniTV",
-    "icone": "icone_ativador",
-    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/ativador.apk",
-    "packageName": "com.example.ativador_unitvfree"
-  },
-  {
-    "nome": "UniTV Free",
-    "icone": "icone_unitvfree",
-    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/unitvfree.apk",
-    "packageName": "com.integration.unitvsiptv"
-  },
+ 
+ 
+
   {
     "nome": "ClonaTela",
     "icone": "icone_clonatela",
@@ -59,12 +44,7 @@
     "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/bonitotv.apk",
     "packageName": "com.android.bonito.stb"
   },
-  {
-    "nome": "Cinema",
-    "icone": "icone_cinema",
-    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/Cinema.apk",
-    "packageName": "com.cinema.app"
-  },
+ 
   {
     "nome": "ReUse",
     "icone": "icone_reuse",
