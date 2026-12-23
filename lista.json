@@ -67,10 +67,10 @@
     "packageName": "com.nathnetwork.xciptv"
   },
   {
-    "nome": "Vivo Player",
-    "icone": "icone_vivo",
-    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/VivoPlayer.apk",
-    "packageName": "iptv.vivo.player"
+    "nome": "wal tv top",
+    "icone": "icone_wal tv top",
+    "url": "https://github.com/p2p-wal/meus-apks/releases/download/v1.0/waltv.top.apk",
+    "packageName": "com.waltv.top.apk"
   },
   {
     "nome": "STV",
