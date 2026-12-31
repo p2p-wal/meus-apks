@@ -2,21 +2,7 @@
   "success": true,
   "status": "success",
   "data": [
-    {
-      "id": 1798709542,
-      "name": "Wal TV Top",
-      "package_name": "com.waltv.top.apk",
-      "version": "v1.0.9",
-      "version_code": 161,
-      "url": "__BASE__/waltv_top.apk",
-      "icon": "__BASE__/waltv_top.png",
-      "size": 17420419,
-      "tag": "ILIMITADO",
-      "description": "Acesso ilimitado",
-      "is_virtual": true,
-      "unlimited": true,
-      "reset_hours": 72
-    },
+   
     {
       "id": 1793587247,
       "name": "Tudo TV",
