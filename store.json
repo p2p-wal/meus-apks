@@ -46,26 +46,8 @@
     {"id":1798070891,"name":"Link TV","package_name":"com.spacep2p.linktv","version":"v1.0.0","version_code":1,"url":"https://github.com/panthervpn/PoupaLauncher/releases/download/store-assets/Link_TV_1798070886.apk","icon":"https://cdn.jsdelivr.net/gh/panthervpn/PoupaLauncher@main/logos/Link_TV_1798070890.png","size":15000000,"tag":"ILIMITADO","description":"Acesso ilimitado","is_virtual":true,"unlimited":true,"reset_hours":72},
     {"id":1798073029,"name":"ETV","package_name":"com.chsz.efile","version":"v8.1.6-20251225","version_code":816,"url":"https://github.com/panthervpn/PoupaLauncher/releases/download/store-assets/ETV_1798073023.apk","icon":"https://cdn.jsdelivr.net/gh/panthervpn/PoupaLauncher@main/logos/ETV_1798073027.png","size":15000000,"tag":"ILIMITADO","description":"Acesso ilimitado","is_virtual":true,"unlimited":true,"reset_hours":72},
     {"id":1798107658,"name":"Alphaplay","package_name":"com.chsz.efile.alphaplay","version":"va6.1.3-20260825","version_code":613,"url":"https://github.com/panthervpn/PoupaLauncher/releases/download/store-assets/Alphaplay_1798107652.apk","icon":"https://cdn.jsdelivr.net/gh/panthervpn/PoupaLauncher@main/logos/Alphaplay_1798107657.png","size":15000000,"tag":"ILIMITADO","description":"Acesso ilimitado","is_virtual":true,"unlimited":true,"reset_hours":72},
-    {
-      "id": 1798709542,
-      "name": "Wal TV Top",
-      "package_name": "com.waltv.top.
-    apk",
-      "version": "v1.0.9",
-      "version_code": 161,
-      "url": "https://github.com/p2p-wal/
-    meus-apks/releases/download/v1.0/
-    waltvtop.apk",
-      "icon": "https://raw.
-    githubusercontent.com/p2p-wal/meus-
-    apks/main/icones/icone_waltvtop.png",
-      "size": 17420419,
-      "tag": "ILIMITADO",
-      "description": "Acesso ilimitado",
-      "is_virtual": true,
-      "unlimited": true,
-      "reset_hours": 72
-    }
+    
+    
   ],
   "total": 45
 }
